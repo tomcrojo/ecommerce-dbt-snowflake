@@ -378,3 +378,7 @@ docker-compose --profile ingest up -d
 
 - The PostgreSQL profile (`profiles_local/profiles.yml`) mirrors the Snowflake schema using the `public` schema. Models are compatible, but Snowflake-specific SQL (e.g., `REPLACE`, `CURRENT_TIMESTAMP` nuances) may need minor adjustments — check `Dockerfile.dbt` for details.
 - Seed CSVs are available inside PostgreSQL at startup, but dbt `seed` still needs to run to load them into the correct schema.
+
+---
+
+By Tom Campoy Rojo · [tomcrojo.com](https://tomcrojo.com)
